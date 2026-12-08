@@ -1,0 +1,18 @@
+Sky Uposatha: files for a new GitHub repository geradsmith81-dev/sky-uposatha (first version, 4 December 2026)
+
+This folder is an upload set, not a program to run. Upload its contents to the repository through GitHub's
+web page, keeping the folder paths:
+  1. On github.com create a new public repository named sky-uposatha, then choose 'Add file' > 'Upload files'.
+  2. Drag in everything in this folder EXCEPT this list and the .streamlit folder (GitHub's web upload skips
+     folders whose names start with a dot). Drag the folders (assets, data, docs, ephem, sharedcore, tests,
+     tools) in as whole folders.
+  3. Commit the upload in one commit.
+  4. Choose 'Add file' > 'Create new file', type the name .streamlit/config.toml and paste the text of
+     'config.toml for GitHub (paste).txt' (its contents, not its name).
+  5. On share.streamlit.io choose 'Create app': repository sky-uposatha, branch main, file app.py. Under
+     'Advanced settings' pick Python 3.12, and set the app's address (custom subdomain) to sky-uposatha, so
+     that it is https://sky-uposatha.streamlit.app/ (the address the home-screen launcher opens). Deploy.
+  6. The first start downloads the NASA JPL file de440s.bsp (32.7 MB; too large for GitHub's web upload),
+     which takes about a minute.
+
+Do not add server.address to the hosted copy's config.
